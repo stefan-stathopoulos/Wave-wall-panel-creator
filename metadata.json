@@ -1,0 +1,6 @@
+{
+  "name": "WaveWall Studio",
+  "description": "Parametric architectural wave wall generator with live 3D inspection, interlocking CNC sheet nesting, and watertight STL & R12 DXF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
